@@ -46,10 +46,3 @@ Trained CBLOF, Isolation Forest, and Auto-Encoders on a scaled 4D feature space 
 1. **The "Micro" Drives the "Macro":** Weekly revenue shocks (like end-of-Q1 budget burns or Fall restocking) are not driven by increased foot traffic. They are entirely dictated by 1-2 massive enterprise technology purchases breaking the statistical baseline.
 2. **Protecting the Margin:** The most toxic financial losses consistently stem from the combination of high-COGS items (like 3D printers) and autonomous discounting. 
 3. **Hybrid Detection is Required:** No single algorithm catches everything. Isolation Forests and Auto-Encoders reliably catch global structural anomalies, but density-based models (CBLOF) are required to catch local, context-specific oddities.
-
-## 👥 Team & Responsibilities
-
-* **Abhishek:** **Data Ingestion & EDA.** Handled initial dataset loading, schema validation, and computed descriptive statistics and feature correlations to establish foundational business logic.
-* **Shruti:** **Univariate Detection.** Applied statistical limits (3-sigma) and tree-based models to single features, identifying the primary global outliers driving data skew (enterprise purchases and toxic loss events).
-* **Abhinav:** **Multivariate Modeling.** Built and trained the core PyOD detection pipeline (CBLOF, IF, AE). Generated contour visualizations to map out inlier boundaries based on density, separability, and reconstruction error.
-* **Tejaswi:** **PCA, Model Consensus & Time-Series.** Executed dimensionality reduction to project 4D anomalies, calculated Jaccard Similarity matrices to quantify model overlap, and developed the weekly rolling-average time-series model to link micro-transaction outliers to macro-level revenue shocks.
